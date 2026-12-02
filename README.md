@@ -4,7 +4,6 @@
 
 The site is 100% static: you publish it for free (for example on GitHub Pages). Only an optional small "relay" (free, at Cloudflare) is used to reach some WebDAV servers that refuse browsers. Everything is explained below, step by step.
 
-*(Note: this is the English version of the post. A French version exists in `REDDIT-FR-sormick-cloud.md`. The relay code in section 3 is identical in both; its code comments are in French and are harmless.)*
 
 ---
 
