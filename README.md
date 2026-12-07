@@ -310,13 +310,6 @@ Application intégrée **Client LLM** (*IA* → *Applications IA*, ou *Mes apps*
 ## Contact
 Dans *À propos*, le lien « Contactez-moi. » ouvre votre **application de messagerie** avec un nouvel e-mail, sans service tiers ni formulaire. Il n'apparaît **que si une adresse est configurée** dans `config.js` : dans cette copie publique elle est vide, donc le lien est masqué. Pour l'activer, remplacez `CONTACT = { to: () => '' }` par `CONTACT = { to: () => 'vous@exemple.org' }` (l'adresse n'est jamais affichée dans l'interface, mais un navigateur doit pouvoir la lire : elle est donc visible dans le code).
 
-## Ce que contient le dépôt public (et ce qu'il ne contient pas)
-- **Aucun mot de passe, jeton, clé ni donnée d'utilisateur** : tout ce qui est secret (identifiants WebDAV, clé OpenSubtitles, notes, playlists) reste dans le navigateur de chaque utilisateur, chiffré avec son mot de passe.
-- `config.js` ne contient ni adresse de relais ni jeton : ils se saisissent dans l'application et vivent dans le profil chiffré. L'adresse de contact y est **vide** dans cette copie ; si vous en mettez une, elle est lisible par quiconque ouvre le code (le navigateur doit pouvoir la lire).
-- Les connexions WebDAV (adresse, utilisateur, mot de passe, icône) sont saisies dans l'application, jamais dans le code.
-- Quelqu'un qui télécharge le dépôt obtient l'application, pas vos données : sans le mot de passe d'un profil, un profil exporté ou le stockage du navigateur est illisible (AES-256-GCM).
-- Avant de publier : vérifiez que `.gitignore` est bien envoyé et ne mettez jamais de mot de passe, de jeton Cloudflare ou de fichier de profil exporté dans le dépôt.
-
 ## Passerelle facultative
 ```bash
 npm install
